@@ -37,23 +37,22 @@
 
 <div dir="rtl" align="right">
 
-### `About OniRoth` — درباره من
+### `About OniRoth` — About Me
 
-یه توسعه‌دهنده وب هستم که هم **بک‌اند** کار میکنم هم ظاهر و تجربه کاربری رو می‌چینم. از طراحی دیتابیس و منطق سرور تا رابط‌های زنده و استایل نهایی، معمولاً کل مسیر پروژه دست خودمه.
+I'm a web developer working across both **backend development** and **UI/UX design**. From database architecture and server-side logic to reactive interfaces and final visual styling, I enjoy handling the entire development process.
 
 <details>
-<summary><b> جزئیات برج‌ها</b></summary>
+<summary><b>Explore My Towers</b></summary>
 
 <br/>
 
-- **PHP:** پایه‌ی هر پروژه؛ منطق سمت سرور، پردازش داده و ارتباط با دیتابیس. (`OOP` · `REST API` · `MySQL`)
-- **Laravel:** فریم‌ورک اصلی؛ ساختار تمیز و مقیاس‌پذیر. (`Eloquent` · `Queues` · `API Resources`)
-- **Livewire:** رابط‌های زنده بدون رفرش و بدون فرانت جدا. (`Reactive UI` · `No extra JS`)
-- **Tailwind:** چیدمان و استایل نهایی، طراحی سایت و کاور اینستاگرام. (`Responsive UI` · `Web Design` · `Instagram Design`)
-- **C++:** سرگرمی جانبی برای فهمیدن این‌که زیر پای فریم‌ورک‌ها چه خبره. (`Learning`)
+- **PHP:** The foundation of my projects; server-side logic, data processing, and database communication. (`OOP` · `REST API` · `MySQL`)
+- **Laravel:** My primary framework for building clean, maintainable, and scalable applications. (`Eloquent` · `Queues` · `API Resources`)
+- **Livewire:** Building dynamic, reactive interfaces without full page reloads or a separate frontend framework. (`Reactive UI` · `Minimal JavaScript`)
+- **Tailwind CSS:** Crafting responsive layouts, website designs, and Instagram graphics. (`Responsive UI` · `Web Design` · `Instagram Design`)
+- **C++:** A side quest to understand what's happening under the hood of modern frameworks. (`Learning`)
 
 </details>
-
 </div>
 
 ```text
