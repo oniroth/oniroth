@@ -1,103 +1,83 @@
-<h1 align="center">🌌 YounesDev</h1>
-<h3 align="center">🚀 Laravel & Livewire Developer | Exploring AI & C++</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=8A2BE2&center=true&vCenter=true&lines=Building+Scalable+Web+Apps;Laravel+%2B+Livewire+Specialist;Clean+UI+%26+Performance+Focused;Exploring+C%2B%2B+and+AI" />
-</p>
+<a href="https://github.com/oniroth"><img src="https://readme-typing-svg.demolab.com?font=&pause=1000&color=1AF7F1&repeat=false&width=435&lines=booting+.+.+.+.+.+.+.+.+.+.+.+ok;initializing+system+.+.+.+ok;%24+whoami;%3E+OniRoth;%3E+Full-Stack+Web+Developer+%28+TALL%29;%3E+PHP+%2F+Laravel+%2F+Livewire+%2F+Tailwind+%2F+Alpinjs;%3E+all+systems+operational.;%3E+status%3A+OK+%E2%9C%93" alt="Typing SVG" /></a>
 
----
-
-## 🧠 About Me
-<div dir="rtl" style="
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  align-items: flex-start;
-  background: rgba(20,20,40,0.4);
-  padding: 16px;
-  border-radius: 12px;
-">
-  <ul style="margin: 0; padding-right: 20px;" dir="rtl">
-    <li>🔭 Currently building a powerful <b>Laravel CMS</b></li>
-    <li>⚙️ متخصص در <b>Laravel + Livewire + Tailwind</b></li>
-    <li>🧠 علاقه‌مند به <b>AI Integration</b></li>
-    <li>💻 تجربه با <b>C++ (low-level thinking mindset)</b></li>
-    <li>🎯 تمرکز روی <b>Clean Code + Performance + UI</b></li>
-  </ul>
 </div>
----
 
-## 🛠 Tech Stack
+```text
+ ██████╗ ███╗   ██╗██╗██████╗  ██████╗ ████████╗██╗  ██╗
+██╔═══██╗████╗  ██║██║██╔══██╗██╔═══██╗╚══██╔══╝██║  ██║
+██║   ██║██╔██╗ ██║██║██████╔╝██║   ██║   ██║   ███████║
+██║   ██║██║╚██╗██║██║██╔══██╗██║   ██║   ██║   ██╔══██║
+╚██████╔╝██║ ╚████║██║██║  ██║╚██████╔╝   ██║   ██║  ██║
+ ╚═════╝ ╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝ ╚═════╝    ╚═╝   ╚═╝  ╚═╝
+```
 
-<p align="center">
-  
-![PHP](https://img.shields.io/badge/PHP-6C63FF?style=for-the-badge&logo=php)
-![Laravel](https://img.shields.io/badge/Laravel-FF3C2F?style=for-the-badge&logo=laravel)
-![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge)
-![Tailwind](https://img.shields.io/badge/Tailwind-38BDF8?style=for-the-badge&logo=tailwind-css)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![AI](https://img.shields.io/badge/AI-8A2BE2?style=for-the-badge)
+```text
+┌─[ SYS_INFO ]───────────────────────────────────────────────────┐
+│ user      : oniroth                                            │
+│ role      : Full Stack developer, designer                     │
+│ stack     : php · laravel · livewire · tailwind                │
+│ side      : c++ - python (learning)                            │
+│ freelance : web design                                         │
+│ status    : ● ONLINE — open to collaboration                   │
+└────────────────────────────────────────────────────────────────┘
+```
 
-</p>
+```text
+┌─[ TOWERS ]─────────────────────────────────────────────────────┐
+│ tower_os/                                                      │
+│ ├── 01_php        [CORE]      server logic · data · mysql      │
+│ ├── 02_laravel    [CORE]      eloquent · queues · auth         │
+│ ├── 03_livewire   [ACTIVE]    reactive ui · no extra js        │
+│ ├── 04_tailwind   [ACTIVE]    responsive ui · web design       │
+│ └── 05_cpp        [LEARNING]  side quest · curiosity           │
+└────────────────────────────────────────────────────────────────┘
+```
 
----
+<div dir="rtl" align="right">
 
-## 🚀 Featured Projects
+### `About OniRoth` — درباره من
 
-- 📰 **AI-Powered Laravel CMS**
-- 🛒 **E-commerce System**
-- 📊 **Admin Dashboard (Livewire + Charts)**
-- ⚡ **Custom File Manager + Media System**
+یه توسعه‌دهنده وب هستم که هم **بک‌اند** کار میکنم هم ظاهر و تجربه کاربری رو می‌چینم. از طراحی دیتابیس و منطق سرور تا رابط‌های زنده و استایل نهایی، معمولاً کل مسیر پروژه دست خودمه.
 
----
+<details>
+<summary><b> جزئیات برج‌ها</b></summary>
 
-## 📊 GitHub Stats
+<br/>
 
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=oniroth&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=oniroth&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+- **PHP:** پایه‌ی هر پروژه؛ منطق سمت سرور، پردازش داده و ارتباط با دیتابیس. (`OOP` · `REST API` · `MySQL`)
+- **Laravel:** فریم‌ورک اصلی؛ ساختار تمیز و مقیاس‌پذیر. (`Eloquent` · `Queues` · `API Resources`)
+- **Livewire:** رابط‌های زنده بدون رفرش و بدون فرانت جدا. (`Reactive UI` · `No extra JS`)
+- **Tailwind:** چیدمان و استایل نهایی، طراحی سایت و کاور اینستاگرام. (`Responsive UI` · `Web Design` · `Instagram Design`)
+- **C++:** سرگرمی جانبی برای فهمیدن این‌که زیر پای فریم‌ورک‌ها چه خبره. (`Learning`)
 
----
+</details>
 
-## 🔥 Activity Streak
+</div>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=oniroth&theme=tokyonight&hide_border=true" />
-</p>
+```text
+┌─[ TERMINAL ]───────────────────────────────────────────────────┐
+│ $ whoami                                                       │
+│ > oniroth                                                      │
+│ $ cat focus.txt                                                │
+│ > clean backend, live interfaces, sharp visuals                │
+│ $ ./collaborate --now                                          │
+│ > ready_                                                       │
+└────────────────────────────────────────────────────────────────┘
+```
 
----
+```text
+┌─[ CONTACT ]────────────────────────────────────────────────────┐
+│ [1] github    github.com/oniroth                               │
+│ [2] telegram                                                   │
+│ [3] website                                                    │
+└────────────────────────────────────────────────────────────────┘
+```
 
-## 🌌 Contribution Snake
+<div align="center">
+</div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/oniroth/oniroth/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-<a href="mailto:#">
-  <img src="https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge&logo=gmail" />
-</a>
-
-<a href="#">
-  <img src="https://img.shields.io/badge/LinkedIn-6C63FF?style=for-the-badge&logo=linkedin" />
-</a>
-
-</p>
-
----
-
-## ⚡ Fun Fact
-
-> "Code is like the universe — elegant, infinite, and full of hidden patterns." 🌌
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
-</p>
+```text
+▌ [↑↓] navigate   [enter] open    [q] quit      ▐
+```
