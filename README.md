@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/oniroth"><img src="https://readme-typing-svg.demolab.com?font=&pause=1000&color=1AF7F1&repeat=false&width=435&lines=booting+.+.+.+.+.+.+.+.+.+.+.+ok;initializing+system+.+.+.+ok;%24+whoami;%3E+OniRoth;%3E+Full-Stack+Web+Developer+%28+TALL%29;%3E+PHP+%2F+Laravel+%2F+Livewire+%2F+Tailwind+%2F+Alpinjs;%3E+all+systems+operational.;%3E+status%3A+OK+%E2%9C%93" alt="Typing SVG" /></a>
+<a href="https://github.com/oniroth"><img src="https://readme-typing-svg.demolab.com?font=&pause=1000&color=1AF7F1&width=500&lines=booting+.+.+.+.+.+.+.+.+.+.+.+ok;initializing+system+.+.+.+ok;%24+whoami;%3E+OniRoth;%3E+Full-Stack+Web+Developer+%28+TALL%29;%3E+PHP+%2F+Laravel+%2F+Livewire+%2F+Tailwind+%2F+Alpinjs;%3E+all+systems+operational.;%3E+status%3A+OK+%E2%9C%93" alt="Typing SVG" /></a>
 
 </div>
 
